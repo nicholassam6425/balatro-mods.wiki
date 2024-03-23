@@ -1,6 +1,5 @@
 . link:https://github.com/nicholassam6425/balatro-mods/wiki[Home]
 . link:https://github.com/nicholassam6425/balatro-mods/wiki/Added-Content[Added Content]
-
 .Useful Documentation
 [%collapsible]
 ====
