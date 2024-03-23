@@ -1,6 +1,7 @@
 . link:https://github.com/nicholassam6425/balatro-mods/wiki[Home]
 . link:https://github.com/nicholassam6425/balatro-mods/wiki/Added-Content[Added Content]
-. Useful Documentation
+
+.Useful Documentation
 [%collapsible]
 ====
 . link:https://github.com/nicholassam6425/balatro-mods/wiki/'Cheating'-in-a-card['Cheating' a card]
